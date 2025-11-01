@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IMG Upload</title>
+
+    <link rel="stylesheet" href="./style.css">
+    <script src="./script.js"></script>
+</head>
+<body>
+    
+    <div class="container">
+        <h1>Bild Hochladen</h1>
+
+        <form id="uploadForm" onsubmit="uploadSubmit(event)">
+            <div class="input-wrapper">
+                <input onchange="fileInputChange(this)" type="file" id="fileInput" name="file" accept="image/*" required>
+            </div>
+            <button type="submit">Hochladen</button>
+        </form>
+
+        <div class="preview-wrapper">
+            <h2>Vorschau:</h2>
+            <img id="imagePreview" src="#" alt="Bildvorschau" style="display:none;">
+        </div>
+    </div>
+</body>
+</html>
